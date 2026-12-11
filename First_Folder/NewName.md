@@ -3,6 +3,6 @@ This is Marek's test stuff.
 this is an extra line
 i think this is an extra line too
 
-...and now another small change
+...and now another large change
 
 
