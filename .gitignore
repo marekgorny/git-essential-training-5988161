@@ -2,3 +2,7 @@
 node_modules
 .tmp
 npm-debug.log
+log01.log
+Second_Folder/*.log
+
+
